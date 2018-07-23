@@ -1,5 +1,7 @@
 # Funkcjonalne
 
+## ogólne
+
 * klient może sprawdzić listę dostępnych walut
 * klient może sprawdzić aktualne kursy walut (w danym dniu)
 * klient może sprawdzić historyczne kursy danej waluty (dla zadanego przedziału)
@@ -12,6 +14,12 @@
 * ilość kupionej oraz sprzedanej waluty
 * kantor posiada interfejs terminałowy oraz Webowy
 * kursy walut zaciągamy ze strony [NBP](http://api.nbp.pl/).
+
+## interfejs Web
+
+* interfejs Webowy posiada jeden ekran
+* layout ekranu jest pokazany [tutaj](https://github.com/mykulyak/warsawjs-workshop-22-project/blob/master/design/design.png).
+
 
 # Technologiczne
 
