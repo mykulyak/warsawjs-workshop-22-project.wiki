@@ -13,9 +13,10 @@
 * kantor zapisuje w trwałym schowku informacje o transakcjach
 * ilość kupionej oraz sprzedanej waluty
 * kantor posiada interfejs terminałowy oraz Webowy
-* kursy walut zaciągamy ze strony [NBP](http://api.nbp.pl/).
+* kursy walut zaciągamy ze strony [NBP](http://api.nbp.pl/)
+* aplikacja powinna posiadać interfejs administracyjny
 
-## interfejs Web powinien umożliwiać
+## interfejs Webowy powinien umożliwiać
 
 * szybki podgląd aktualnych kursów sprzedaży walut w danym dniu
 * wybór operacji - kupno, sprzedaż czy wymiana
@@ -26,9 +27,16 @@
 * wpisanie kwoty waluty
     * przy polu z kwotą powinien być napis wskazujący której waluty dotyczy 
 
+## interfejs administracyjny powinien umożliwiać
+
+* ustawienie osobnych kwot prowizji pobieranych przez kantor podczas kupno i sprzedaży
+* podgląd statystyk sprzedaży
+    * kwoty sprzedanych i zakupionych walut zgrupowane po dniu
+
 # Technologiczne
 
 * aplikacja składa się z części serwerowej oraz klienckiej
+* aplikacja powinna być napisana w języku JavaScript, preferowana jest wersja standardu ES6 lub późniejszym
 * część serwerowa powinna być oparta o framework [Express.js](https://expressjs.com/)
 * część kliencka powinna być oparta o framework [React.js](https://reactjs.org/)
 * aplikacja powinna posiadać testy jednostkowe, napisane w oparciu o framework [Jest](https://jestjs.io/)
