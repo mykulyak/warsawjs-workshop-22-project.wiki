@@ -15,11 +15,16 @@
 * kantor posiada interfejs terminałowy oraz Webowy
 * kursy walut zaciągamy ze strony [NBP](http://api.nbp.pl/).
 
-## interfejs Web
+## interfejs Web powinien umożliwiać
 
-* interfejs Webowy posiada jeden ekran
-* layout ekranu jest pokazany [tutaj](https://github.com/mykulyak/warsawjs-workshop-22-project/blob/master/design/design.png).
-
+* szybki podgląd aktualnych kursów sprzedaży walut w danym dniu
+* wybór operacji - kupno, sprzedaż czy wymiana
+* wybór walut
+    * jeśli sprzedajemy lub kupujemy, klient może wybrać tylko jedną walutę (wybór innej jest blokowany)
+    * jeśli klient wymienia walutę, aplikacja wymaga zaznaczenie obu waluty
+    * interfejs nie pozwala wybrać taką samą walutę kupna i sprzedaży
+* wpisanie kwoty waluty
+    * przy polu z kwotą powinien być napis wskazujący której waluty dotyczy 
 
 # Technologiczne
 
@@ -28,3 +33,5 @@
 * część kliencka powinna być oparta o framework [React.js](https://reactjs.org/)
 * aplikacja powinna posiadać testy jednostkowe, napisane w oparciu o framework [Jest](https://jestjs.io/)
 * pokrycie kodu testami jednostkowymi nie powinno być mniejsze niż 80%
+* aplikacja powinna być testowana automatycznie po każdym komicie do repozytorium na GitHub
+* po udanych testach aplikacja powinna być budowana i udostępniana na serwisie [Heroku](http://heroku.com)
