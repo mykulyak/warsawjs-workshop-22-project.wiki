@@ -120,4 +120,3 @@ Skrót od Behavior-driven development.
 - Jasmine
 - Chai
 - Sinon
-
