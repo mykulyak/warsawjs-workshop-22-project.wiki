@@ -94,4 +94,30 @@ Jest to skrót od Test-Driven Development.
 
 # Krąg życia TDD
 
-# 
+# BDD
+
+Skrót od Behavior-driven development. 
+
+- definiują strukturę formułowania wymagań
+- dopełnia się z TDD
+
+# BDD, Given-When-Then
+
+- Given - ustawia kontekst (np. określa wartości początkowe)
+- When - opisuje akcję lub zdarzenia
+- Then - określa oczekiwane wyniki
+
+# Framework Jest
+
+- prosty w użyciu
+- praktycznie nie wymaga konfiguracji
+- ma w sobie praktycznie wszystko - runner, strukturę, asercje
+- rozszerzalny
+
+# Inne frameworki i biblioteki
+
+- Mocha
+- Jasmine
+- Chai
+- Sinon
+
